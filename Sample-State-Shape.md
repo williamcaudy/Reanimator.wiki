@@ -75,7 +75,7 @@
         "userId": 6
       }
     },
-    "friends": {
+    "friendships": {
       "1": {
         "id": 1,
         "followerId": 1,
