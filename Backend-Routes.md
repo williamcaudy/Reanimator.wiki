@@ -4,8 +4,10 @@
 
 ## API Endpoints
 ### `users`
-* `api/users/:userId` -- get a particular user's profile
-* `api/users/:userId/collections/:collectionId` -- get a particular user's collections
+* `POST api/users/signup` -- create a new user
+* `POST api/users/signin` -- sign a user in
+* `GET api/users/:userId` -- get a particular user's profile
+* `GET api/users/:userId/collections/:collectionId` -- get a collection from a particular user
 * `api/users/:userId/collections/:collectionId/images` -- get all images from a specific collection
 * `api/users/:userId/followers` -- get all users following a certain user
 * `api/users/:userId/following` -- get all users that a certain user is following
