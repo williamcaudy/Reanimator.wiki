@@ -1,18 +1,18 @@
 # Backend Routes
 ## HTML
-* `GET /` `frontend/public/index.html`
+* `GET /` `index#root`
 
 ## API Endpoints
 ### `users`
-* `api/users/:userId`
-* `api/users/:userId/collections/:collectionId`
-* `api/users/:userId/collections/:collectionId/images`
-* `api/users/:userId/followers`
-* `api/users/:userId/following`
-* `api/users/:userId/following/collections`
+* `api/users/:userId` -- get a particular user's profile
+* `api/users/:userId/collections/:collectionId` -- get a particular user's collections
+* `api/users/:userId/collections/:collectionId/images` -- get all images from a specific collection
+* `api/users/:userId/followers` -- get all users following a certain user
+* `api/users/:userId/following` -- get all users that a certain user is following
+* `api/users/:userId/following/collections` -- get all collections from a user you are following
 
 ### `collections`
-* `api/collections`
-* `api/collections/:collectionId`
-* `api/collections/:collectionId/likes`
-* `api/collections/:collectionId/comments`
+* `api/collections` -- get all collections
+* `api/collections/:collectionId` -- get a specific collection
+* `api/collections/:collectionId/likes` -- get all of a collection's likes
+* `api/collections/:collectionId/comments` -- get all of a collection's comments
