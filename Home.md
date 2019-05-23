@@ -5,6 +5,6 @@ Welcome to the Reanimator wiki!
 [Reanimator Live](https://flex-reanimator.herokuapp.com/#/)
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Sample State](sample-state-shape)
++ [Sample State](sample-state)
 + [Frontend Routes](frontend-routes)
 + [Backend Routes](backend-routes)
