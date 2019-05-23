@@ -14,8 +14,6 @@
 * `GET api/collections/:collectionId` -- get a specific collection
 * `POST api/collections` -- create a new collection
 * `DELETE api/collections/:collectionId` -- delete a collection and all its images
-* `GET api/collections/:collectionId/likes` -- get all of a collection's likes
-* `GET api/collections/:collectionId/comments` -- get all of a collection's comments
 * `GET api/following/:friendId/collections` -- get all collections from a user you are following
 
 ### `images`
@@ -27,4 +25,15 @@
 ### `friendships`
 * `GET api/followers` -- get all users follow you
 * `GET api/following` -- get all users you are following
+* `POST api/following/:userId` -- follow another user
+* `DELETE api/following/:userId` -- unfollow a user
 
+### `comments`
+* `GET api/collections/:collectionId/comments` -- get all of a collection's comments
+* `POST api/collections/:collectionId/comments` -- make a comment on a collection
+* `DELETE api/collections/:collectionId/comments/:commentId` -- remove a comment from a collection
+
+### `likes`
+* `GET api/collections/:collectionId/likes` -- get all of a collection's likes
+* `POST api/collections/:collectionId/likes` -- like a collection
+* `DELETE api/collections/:collectionId/likes` -- unlike a collection
