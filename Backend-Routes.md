@@ -8,10 +8,11 @@
 * `POST api/users/signin` -- sign a user in
 * `GET api/users/:userId` -- get a particular user's profile
 * `GET api/users/:userId/collections/:collectionId` -- get a collection from a particular user
-* `api/users/:userId/collections/:collectionId/images` -- get all images from a specific collection
-* `api/users/:userId/followers` -- get all users following a certain user
-* `api/users/:userId/following` -- get all users that a certain user is following
-* `api/users/:userId/following/collections` -- get all collections from a user you are following
+* `POST api/users/:userId/collections` -- create new collection
+* `GET api/users/:userId/collections/:collectionId/images` -- get all images from a specific collection
+* `GET api/users/:userId/followers` -- get all users following a certain user
+* `GET api/users/:userId/following` -- get all users that a certain user is following
+* `GET api/users/:userId/following/collections` -- get all collections from a user you are following
 
 ### `collections`
 * `api/collections` -- get all collections
