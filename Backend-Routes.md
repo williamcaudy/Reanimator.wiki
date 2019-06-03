@@ -14,7 +14,7 @@
 * `GET api/collections/:collectionId` -- get a specific collection
 * `POST api/collections` -- create a new collection
 * `DELETE api/collections/:collectionId` -- delete a collection and all its images
-* `GET api/following/:friendId/collections` -- get all collections from a user you are following
+* `GET api/friendships/:friendId/collections` -- get all collections from a user you are following
 
 ### `images`
 * `GET api/collections/:collectionId/images` -- get all images from a specific collection
