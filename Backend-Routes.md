@@ -17,7 +17,7 @@
 * `GET api/friendships/:friendId/collections` -- get all collections from a user you are following
 
 ### `images`
-* `GET api/collections/:collectionId/images` -- get all images from a specific collection
+* `GET api/collections/:collectionId/images` -- get all images from a specific collection LAST ROUTE CHECKED
 * `POST api/collections/:collectionId/images` -- add image to a specific collection
 * `GET api/collections/:collectionId/images/:imageId` -- get an image from a collection
 * `DELETE api/collections/:collectionId/images/:imageId` -- remove an image from a collection
