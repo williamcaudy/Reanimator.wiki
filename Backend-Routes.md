@@ -24,9 +24,9 @@
 
 ### `friendships`
 * `GET api/friendships/followers` -- get all users follow you 
-* `GET api/friendships/following` -- get all users you are following LAST ROUTE CHECKED
+* `GET api/friendships/following` -- get all users you are following 
 * `POST api/friendships/following/:userId` -- follow another user
-* `DELETE api/friendships/following/:userId` -- unfollow a user
+* `DELETE api/friendships/following/:userId` -- unfollow a user LAST ROUTE CHECKED
 
 ### `comments`
 * `GET api/collections/:collectionId/comments` -- get all of a collection's comments
