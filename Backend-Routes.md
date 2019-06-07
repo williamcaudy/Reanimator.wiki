@@ -18,12 +18,12 @@
 
 ### `images`
 * `GET api/collections/:collectionId/images` -- get all images from a specific collection
-* `POST api/collections/:collectionId/images` -- add image to a specific collection LAST ROUTE CHECKED
+* `POST api/collections/:collectionId/images` -- add image to a specific collection
 * `GET api/collections/:collectionId/images/:imageId` -- get an image from a collection
 * `DELETE api/collections/:collectionId/images/:imageId` -- remove an image from a collection
 
 ### `friendships`
-* `GET api/followers` -- get all users follow you
+* `GET api/followers` -- get all users follow you LAST ROUTE CHECKED
 * `GET api/following` -- get all users you are following
 * `POST api/following/:userId` -- follow another user
 * `DELETE api/following/:userId` -- unfollow a user
