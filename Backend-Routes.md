@@ -23,10 +23,10 @@
 * `DELETE api/collections/:collectionId/images/:imageId` -- remove an image from a collection
 
 ### `friendships`
-* `GET api/followers` -- get all users follow you LAST ROUTE CHECKED
-* `GET api/following` -- get all users you are following
-* `POST api/following/:userId` -- follow another user
-* `DELETE api/following/:userId` -- unfollow a user
+* `GET api/friendships/followers` -- get all users follow you 
+* `GET api/friendships/following` -- get all users you are following LAST ROUTE CHECKED
+* `POST api/friendships/following/:userId` -- follow another user
+* `DELETE api/friendships/following/:userId` -- unfollow a user
 
 ### `comments`
 * `GET api/collections/:collectionId/comments` -- get all of a collection's comments
