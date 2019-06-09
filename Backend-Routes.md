@@ -31,7 +31,7 @@
 ### `comments`
 * `GET api/collections/:collectionId/comments` -- get all of a collection's comments
 * `POST api/collections/:collectionId/comments` -- make a comment on a collection
-* `DELETE api/collections/:collectionId/comments/:commentId` -- remove a comment from a collection
+* `DELETE api/collections/:collectionId/comments/:commentId` -- remove a comment from a collection LAST ROUTE CHECKED
 
 ### `likes`
 * `GET api/collections/:collectionId/likes` -- get all of a collection's likes
